@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARH Strength Academy</title>
-<meta name="description" content="Powerlifting coaching in Stockholm with Anton Rivas Huerta. A personal program for squat, bench press and deadlift, technique feedback and ongoing follow-up. 500 SEK/month.">
+<meta name="description" content="Powerlifting coaching in Stockholm with Anton Rivas Huerta. A personal program for squat, bench press and deadlift, technique feedback and ongoing follow-up. 500 SEK/month in Sweden, 50 EUR/month for international lifters.">
 <meta property="og:title" content="ARH Strength Academy: powerlifting coaching in Stockholm">
 <meta property="og:description" content="Personal powerlifting coaching with Anton Rivas Huerta.">
 <meta property="og:image" content="https://arhstrengthacademy.github.io/logo-blue.png">
@@ -45,7 +45,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <a class="btn btn--primary" href="#apply-now">Apply for coaching</a>
     <a class="btn btn--secondary" href="#book">Book an intro call</a>
    </div>
-   <p class="hero__price"><b>500 SEK/month</b></p>
+   <dl class="hero__price"><div><dt>Lifters in Sweden</dt><dd><b>500</b> SEK/month</dd></div><div><dt>International lifters</dt><dd><b>50</b> EUR/month</dd></div></dl>
   </div>
   <div class="plate times">
    <div class="times__top"><h2>Next intro calls</h2><span>30 minutes, video call or phone</span></div>
@@ -63,37 +63,46 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 </div>
 
 <section id="coaching">
- <div class="container split">
-  <div>
+ <div class="container">
+  <div class="head">
    <h2>Coaching built around you</h2>
-   <p class="lead" style="margin-top:var(--space-lg)">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
+   <p class="lead">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
   </div>
-  <article class="plate offer">
-   <div class="offer__fig"><span class="num">500</span></div>
-   <div class="offer__unit"><h3>Powerlifting coaching</h3>SEK per month</div>
-   <ul>
-    <li>Personal program for squat, bench press and deadlift</li>
-    <li>Program adjusted to how your training goes</li>
-    <li>Technique feedback on your filmed sets</li>
-    <li>Advice on warm-up, recovery and nutrition</li>
-   </ul>
-   <a class="btn btn--primary" href="#apply-now">Apply for coaching</a>
-  </article>
+  <div class="prices">
+   <article class="plate price">
+    <h3>Lifters in Sweden</h3>
+    <p class="price__fig"><span class="num">500</span><span class="price__unit">SEK<small>per month</small></span></p>
+   </article>
+   <article class="plate price">
+    <h3>International lifters</h3>
+    <p class="price__fig"><span class="num">50</span><span class="price__unit">EUR<small>per month</small></span></p>
+   </article>
+   <div class="included">
+    <h3>Included in both</h3>
+    <ul>
+     <li>Personal program for squat, bench press and deadlift</li>
+     <li>Program adjusted to how your training goes</li>
+     <li>Technique feedback on your filmed sets</li>
+     <li>Advice on warm-up, recovery and nutrition</li>
+    </ul>
+    <a class="btn btn--primary" href="#apply-now">Apply for coaching</a>
+   </div>
+  </div>
  </div>
 </section>
 
-<section class="band" id="how-it-works">
+<section class="band band--ink" id="how-it-works">
  <div class="container">
   <div class="head">
    <h2>How it works</h2>
    <p class="lead">From your application to your first session on the program.</p>
   </div>
   <ol class="steps">
-   <li><em>Day 1</em><h3>Apply</h3><p>Fill in the form with your maxes, your goals and how often you can train.</p></li>
-   <li><em>Next</em><h3>Kick-off call</h3><p>We go through injuries, equipment, schedule and what you want to achieve.</p></li>
-   <li><em>Week 1</em><h3>Your program</h3><p>You get your program and film your heavy sets.</p></li>
-   <li><em>Every week</em><h3>Follow-up</h3><p>I review your videos and training log and adjust the program.</p></li>
-   <li><em>Meet day</em><h3>New maxes</h3><p>Test day or competition, with a plan for every attempt.</p></li>
+   <li><span class="steps__n" aria-hidden="true">01</span><em>Day 1</em><h3>Apply</h3><p>Fill in the form with your maxes, your goals and how often you can train.</p></li>
+   <li><span class="steps__n" aria-hidden="true">02</span><em>Next</em><h3>Kick-off call</h3><p>We go through injuries, equipment, schedule and what you want to achieve.</p></li>
+   <li><span class="steps__n" aria-hidden="true">03</span><em>Week 1</em><h3>Your program</h3><p>You get your program and film your heavy sets.</p></li>
+   <li><span class="steps__n" aria-hidden="true">04</span><em>Every week</em><h3>Follow-up</h3><p>I review your videos and training log and adjust the program.</p></li>
+   <li><span class="steps__n" aria-hidden="true">05</span><em>Meet day</em><h3>New maxes</h3><p>Test day or competition, with a plan for every attempt.</p></li>
   </ol>
  </div>
 </section>
@@ -106,10 +115,10 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
    <p>No templates. Two lifters with the same maxes can need different training. I build your program around how heavy your sets feel and how your technique holds up.</p>
   </div>
   <ul class="rows">
-   <li><b>Squat</b><span>Depth, a braced core and a bar path that holds as the weight goes up.</span></li>
-   <li><b>Bench press</b><span>Setup, arch and a paused rep that meets competition rules.</span></li>
-   <li><b>Deadlift</b><span>Conventional or sumo, whichever suits your body.</span></li>
-   <li><b>Beyond the lifts</b><span>Warm-up, mobility, sleep and food that support your training.</span></li>
+   <li><b><i class="lift lift--squat" aria-hidden="true"></i>Squat</b><span>Depth, a braced core and a bar path that holds as the weight goes up.</span></li>
+   <li><b><i class="lift lift--bench" aria-hidden="true"></i>Bench press</b><span>Setup, arch and a paused rep that meets competition rules.</span></li>
+   <li><b><i class="lift lift--deadlift" aria-hidden="true"></i>Deadlift</b><span>Conventional or sumo, whichever suits your body.</span></li>
+   <li><b><i class="lift lift--more" aria-hidden="true"></i>Beyond the lifts</b><span>Warm-up, mobility, sleep and food that support your training.</span></li>
   </ul>
  </div>
 </section>
@@ -157,6 +166,9 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
    <form class="form" id="apply" novalidate>
     <label>Name<input id="f-name" autocomplete="name" required></label>
     <label>Email<input id="f-mail" type="email" autocomplete="email" required></label>
+    <label class="full">Where do you live?
+     <select id="f-region"><option>Sweden (500 SEK/month)</option><option>Outside Sweden (50 EUR/month)</option></select>
+    </label>
     <label class="full">Training experience
      <select id="f-exp"><option>Less than 1 year</option><option selected>1 to 3 years</option><option>3 to 5 years</option><option>More than 5 years</option></select>
     </label>
@@ -219,7 +231,8 @@ const faq=[
  ['Is it for beginners?','Yes. As a beginner we put more focus on technique and build up your training volume at a steady pace.'],
  ['What equipment do I need?','A barbell, plates, a squat rack and a bench. A belt and knee sleeves are good to have but not required at the start.'],
  ['How do I get technique feedback?','You film your heavy sets and send them to me. Film from the side at about hip height so your whole body is in view.'],
- ['How much does it cost?','500 SEK per month.'],
+ ['How much does it cost?','500 SEK per month for lifters in Sweden and 50 EUR per month for international lifters.'],
+ ['Can I join from outside Sweden?','Yes. You film your sets and get your program and feedback online, wherever you train.'],
  ['Can I train with an injury?','We train around minor issues. With acute pain or a new injury, see a doctor or physiotherapist first.']
 ];
 const fq=document.getElementById('faq');
@@ -241,11 +254,11 @@ form.addEventListener('submit',async e=>{
  const name=v('f-name'),mail=v('f-mail');
  const okN=field('f-name',!!name),okM=field('f-mail',/^\S+@\S+\.\S+$/.test(mail));
  if(!okN||!okM){msg.textContent='Write your name and an email like name@example.com.';return}
- const body=`Name: ${name}\nEmail: ${mail}\nTraining experience: ${v('f-exp')}\nSquat: ${v('f-sq')||'-'} kg\nBench press: ${v('f-bp')||'-'} kg\nDeadlift: ${v('f-dl')||'-'} kg\n\nGoals and other info:\n${v('f-msg')||'-'}`;
+ const body=`Name: ${name}\nEmail: ${mail}\nLives in: ${v('f-region')}\nTraining experience: ${v('f-exp')}\nSquat: ${v('f-sq')||'-'} kg\nBench press: ${v('f-bp')||'-'} kg\nDeadlift: ${v('f-dl')||'-'} kg\n\nGoals and other info:\n${v('f-msg')||'-'}`;
  if(!W3F_KEY){fallback(name,body,'Nothing is sent yet.');return}
  sendBtn.disabled=true;msg.textContent='Sending your application…';
  try{
-  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3F_KEY,subject:'Coaching application: '+name,from_name:'ARH Strength Academy website',replyto:mail,name,email:mail,'Training experience':v('f-exp'),'Squat (kg)':v('f-sq')||'-','Bench press (kg)':v('f-bp')||'-','Deadlift (kg)':v('f-dl')||'-','Goals and other info':v('f-msg')||'-',botcheck:''})});
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3F_KEY,subject:'Coaching application: '+name,from_name:'ARH Strength Academy website',replyto:mail,name,email:mail,'Lives in':v('f-region'),'Training experience':v('f-exp'),'Squat (kg)':v('f-sq')||'-','Bench press (kg)':v('f-bp')||'-','Deadlift (kg)':v('f-dl')||'-','Goals and other info':v('f-msg')||'-',botcheck:''})});
   const j=await r.json();
   if(!j.success)throw new Error(j.message);
   form.reset();msg.textContent=`Thanks ${name}, your application is sent. I’ll get back to you at ${mail}.`;

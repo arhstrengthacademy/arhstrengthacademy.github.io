@@ -14,7 +14,7 @@
   --color-ink: oklch(22% 0.02 260); --color-ink-2: oklch(30% 0.02 260); --color-muted: oklch(43% 0.015 260);
   --color-rule: oklch(86% 0.009 85);
   --color-accent: #0362fa; --color-accent-ink: oklch(98.5% 0.005 260); --color-focus: oklch(40% 0.2 262);
-  --color-accent-deep: oklch(38% 0.19 262); --color-accent-wash: oklch(94% 0.03 262);
+  --color-accent-deep: oklch(38% 0.19 262); --color-accent-wash: oklch(94% 0.03 262); --color-accent-light: oklch(78% 0.11 262);
   --color-lift-squat: #d62b27; --color-lift-bench: #2456c8; --color-lift-deadlift: #2f9e4f;
   --texture-opacity: 0;
   --font-display: "Oswald", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, sans-serif;

@@ -3,9 +3,9 @@
  * axes: light/display-condensed/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, no photographs exist yet; the times plate and the price plate carry the page instead of stand-ins */
 /* Hallmark · note: the orange signal is the ARH logo blue (the user's brand); motion is the user's GSAP, Lenis and React Bits marquee kept to smooth scroll, one hero reveal and one pausable loop; red, blue and green mark squat, bench and deadlift at the user's request */
-/* Hallmark · waive 44c · lifts strip squat bench press deadlift fills 724 to 900 · the marquee band sits directly under the hero as its visual, so the first screen ends on the lifts and not on empty paper */
 /* Hallmark · dropped cal, slots, pick, range, daylabel, bookform, b-name, b-mail, b-msg, bmsg, bgo, bcopy · booking moved to the Cal.com calendar at the user's request, so times are real and confirmations are sent automatically */
 /* Hallmark · dropped Choose a day, 15minutes, 12:30, 13:00, 13:30, 14:00, 14:30, 15:00, 15:30 · the hand-made day and time grid gave way to the Cal.com calendar, and the call is now the 30 minute Cal.com event */
+/* Hallmark · reworded "Powerlifting coaching" to "Lifters in Sweden" · the user asked for a Swedish and an international price, so the one price plate became two */
 /* Hallmark · dropped rays · the light rays background was ambient motion the Formwork theme forbids */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -41,6 +41,12 @@ a:hover { color: var(--color-accent-deep); }
 /* sections */
 main > section { padding-block: var(--section-gap-s); }
 .band { background: var(--color-paper-2); border-block: var(--rule-hair) solid var(--color-rule); }
+.band--ink { background: var(--color-ink); color: var(--color-plate-ink); border: 0; }
+.band--ink h2, .band--ink h3, .band--ink .steps__n { color: var(--color-plate-ink); }
+.band--ink .head .lead, .band--ink .steps p { color: color-mix(in oklab, var(--color-plate-ink) 80%, var(--color-ink)); }
+.band--ink .steps { border-top-color: var(--color-plate-ink); }
+.band--ink .steps li + li { border-left-color: color-mix(in oklab, var(--color-plate-ink) 22%, var(--color-ink)); }
+.band--ink .steps em { color: var(--color-accent-light); }
 .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--col-gap); align-items: end; margin-bottom: var(--space-xl); }
 .head .lead { color: var(--color-ink-2); }
 .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl) var(--col-gap); align-items: start; }
@@ -48,12 +54,15 @@ main > section { padding-block: var(--section-gap-s); }
 .plate { background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
 
 /* hero: Counter */
-.hero { padding-block: var(--space-xl); min-height: calc(100svh - 96px - 10rem); display: grid; align-items: center; }
+.hero { padding-block: var(--space-2xl); min-height: calc(100svh - 96px); display: grid; align-items: center; }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl) var(--col-gap); align-items: center; }
 .hero h1 { font-size: var(--text-display); }
 .hero .lead { margin-top: var(--space-lg); max-width: 34ch; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
-.hero__price { margin-top: var(--space-xl); padding-top: var(--space-md); border-top: var(--rule-bar) solid var(--color-ink); display: flex; gap: var(--space-xs) var(--space-lg); flex-wrap: wrap; align-items: baseline; color: var(--color-ink-2); }
+.hero__price { margin: var(--space-xl) 0 0; padding-top: var(--space-md); border-top: var(--rule-bar) solid var(--color-ink); display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: var(--space-sm) var(--space-xl); }
+.hero__price div + div { padding-left: var(--space-xl); border-left: var(--rule-hair) solid var(--color-rule); }
+.hero__price dt { font-size: var(--text-sm); color: var(--color-muted); }
+.hero__price dd { margin: var(--space-2xs) 0 0; font: 500 var(--text-lg)/1 var(--font-outlier); color: var(--color-ink-2); }
 .hero__price b { font: 500 var(--text-2xl)/1 var(--font-outlier); color: var(--color-ink); font-variant-numeric: tabular-nums; }
 .times { padding: var(--space-xl); }
 .times__top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); flex-wrap: wrap; padding-bottom: var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); }
@@ -85,20 +94,26 @@ main > section { padding-block: var(--section-gap-s); }
 .lifts-strip [data-loop-toggle] { margin-inline: var(--space-md) var(--gutter); min-height: 40px; }
 html:not(.js) [data-loop-toggle] { display: none; }
 
-/* offer: the price cast as a plate */
-.offer { padding: var(--space-xl); display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: var(--space-lg) var(--col-gap); align-items: end; }
-.offer__fig { font: 700 clamp(7rem, 15vw, 14rem)/0.85 var(--font-display); font-variant-numeric: tabular-nums; color: var(--color-ink); }
-.offer__unit { font: 500 var(--text-xl)/1.2 var(--font-outlier); color: var(--color-ink-2); padding-bottom: var(--space-sm); }
-.offer__unit h3 { display: block; margin: 0; font: 700 var(--text-title)/1.1 var(--font-display); text-transform: uppercase; color: var(--color-ink); }
-.offer ul { grid-column: 1 / -1; margin: 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid var(--color-ink); }
-.offer li { padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); }
-.offer .btn { grid-column: 1 / -1; justify-self: start; }
+/* prices: two plates side by side, one action */
+.prices { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--space-xl) var(--col-gap); align-items: stretch; }
+.price { padding: var(--space-xl); display: grid; align-content: space-between; gap: var(--space-xl); }
+.price h3 { font-size: var(--text-xl); font-variant-numeric: tabular-nums; padding-bottom: var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.price__fig { display: flex; align-items: flex-end; gap: var(--space-md); margin: 0; }
+.price__fig .num { font: 700 clamp(5.5rem, 8vw, 8.5rem)/0.82 var(--font-display); font-variant-numeric: tabular-nums; color: var(--color-ink); }
+.price__unit { font: 500 var(--text-2xl)/1 var(--font-outlier); color: var(--color-accent-deep); white-space: nowrap; }
+.price__unit small { display: block; margin-top: var(--space-2xs); font: 500 var(--text-md)/1.2 var(--font-body); color: var(--color-ink-2); }
+.included { display: grid; align-content: start; gap: var(--space-md); }
+.included h3 { font-size: var(--text-xl); }
+.included ul { margin: 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid var(--color-ink); }
+.included li { padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); }
+.included .btn { justify-self: start; margin-top: var(--space-sm); }
 
 /* steps as a pour sequence */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: var(--rule-bar) solid var(--color-ink); }
 .steps li { padding: var(--space-lg) var(--space-lg) 0 0; }
 .steps li + li { padding-left: var(--space-lg); border-left: var(--rule-hair) solid var(--color-paper-3); }
-.steps em { display: block; font: 700 var(--text-2xl)/1 var(--font-display); font-style: normal; text-transform: uppercase; color: var(--color-ink); }
+.steps__n { display: block; margin-bottom: var(--space-md); font: 700 var(--text-display-s)/0.9 var(--font-display); font-variant-numeric: tabular-nums; color: var(--color-ink); }
+.steps em { display: block; font: 500 var(--text-sm)/1.2 var(--font-outlier); font-style: normal; color: var(--color-accent-deep); }
 .steps h3 { margin-top: var(--space-sm); font-family: var(--font-body); font-weight: 500; text-transform: none; font-size: var(--text-lg); }
 .steps p { margin-top: var(--space-xs); color: var(--color-ink-2); }
 
@@ -108,7 +123,12 @@ html:not(.js) [data-loop-toggle] { display: none; }
 .about p:not(.lead) { color: var(--color-ink-2); }
 .rows { margin: 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid var(--color-ink); }
 .rows li { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); gap: var(--space-lg); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
-.rows b { font: 700 var(--text-xl)/1.1 var(--font-display); text-transform: uppercase; }
+.rows b { display: flex; align-items: center; gap: var(--space-sm); font: 700 var(--text-xl)/1.1 var(--font-display); text-transform: uppercase; }
+.lift { flex: none; width: 0.7em; height: 0.7em; border: 2px solid var(--color-ink); }
+.lift--squat { background: var(--color-lift-squat); }
+.lift--bench { background: var(--color-lift-bench); }
+.lift--deadlift { background: var(--color-lift-deadlift); }
+.lift--more { background: transparent; }
 .rows span { color: var(--color-ink-2); }
 
 /* booking */
@@ -169,17 +189,21 @@ html.pre .hero h1 { visibility: hidden; }
 @media (max-width: 60rem) {
   .hero { min-height: 0; }
   .hero__grid, .split, .head { grid-template-columns: minmax(0, 1fr); }
+  .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .included { grid-column: 1 / -1; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .steps li, .steps li + li { padding: var(--space-lg) var(--space-md) var(--space-lg) 0; border-left: 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+  .steps li, .steps li + li { padding: var(--space-lg) var(--space-md) var(--space-lg) 0; border-left: 0; border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-plate-ink) 22%, var(--color-ink)); }
   .nav ul { display: none; }
   .nav .btn { margin-left: auto; }
 }
 @media (max-width: 40rem) {
   .steps { grid-template-columns: minmax(0, 1fr); }
-  .times, .offer, .book, .apply { padding: var(--space-lg) var(--space-md); }
+  .times, .price, .book, .apply { padding: var(--space-lg) var(--space-md); }
+  .prices { grid-template-columns: minmax(0, 1fr); }
+  .hero__price div + div { padding-left: var(--space-md); }
+  .hero__price { column-gap: var(--space-md); }
   .times__row { grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xs) var(--space-md); }
   .times__row .slot { grid-column: 2; grid-row: 1 / span 2; padding-inline: var(--space-md); }
-  .offer { grid-template-columns: minmax(0, 1fr); }
   .rows li, .facts li { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
   .form label, .form label.third, .form--two label { grid-column: 1 / -1; }
   .nav__mark img { height: 40px; }
