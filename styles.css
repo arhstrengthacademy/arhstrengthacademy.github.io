@@ -2,7 +2,7 @@
  * hero: Counter · nav: floating bar · footer: mast · imagery: none (no photographs given; the logo and the booking times carry it) · signature: the next free intro calls as buttons on a cast plate · formwork: drawing pour, brand blue for the orange
  * axes: light/display-condensed/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, no photographs exist yet; the times plate and the price plate carry the page instead of stand-ins */
-/* Hallmark · note: the orange signal is the ARH logo blue (the user's brand); motion is the user's GSAP, Lenis and React Bits marquee kept to smooth scroll, one hero reveal and one pausable loop; red, blue and green mark squat, bench and deadlift at the user's request */
+/* Hallmark · note: the orange signal is the ARH logo blue (the user's brand); motion is the user's GSAP, Lenis and React Bits marquee kept to smooth scroll, one hero reveal, the steps rising once, the prices rolling up once (React Bits CountUp) and one pausable loop; red, blue and green mark squat, bench and deadlift at the user's request */
 /* Hallmark · dropped cal, slots, pick, range, daylabel, bookform, b-name, b-mail, b-msg, bmsg, bgo, bcopy · booking moved to the Cal.com calendar at the user's request, so times are real and confirmations are sent automatically */
 /* Hallmark · dropped Choose a day, 15minutes, 12:30, 13:00, 13:30, 14:00, 14:30, 15:00, 15:30 · the hand-made day and time grid gave way to the Cal.com calendar, and the call is now the 30 minute Cal.com event */
 /* Hallmark · reworded "Powerlifting coaching" to "Lifters in Sweden" · the user asked for a Swedish and an international price, so the one price plate became two */
@@ -98,7 +98,7 @@ html:not(.js) [data-loop-toggle] { display: none; }
 
 /* prices: two plates side by side, one action */
 .prices { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--space-xl) var(--col-gap); align-items: stretch; }
-.price { padding: var(--space-xl); display: grid; align-content: space-between; gap: var(--space-xl); }
+.price { padding: var(--space-xl); display: grid; align-content: start; gap: var(--space-lg); }
 .price h3 { font-size: var(--text-xl); font-variant-numeric: tabular-nums; padding-bottom: var(--space-sm); border-bottom: var(--rule-bar) solid var(--color-ink); }
 .price__fig { display: flex; align-items: flex-end; gap: var(--space-md); margin: 0; }
 .price__fig .num { font: 700 clamp(5.5rem, 8vw, 8.5rem)/0.82 var(--font-display); font-variant-numeric: tabular-nums; color: var(--color-ink); }
@@ -217,3 +217,5 @@ html.pre .hero h1 { visibility: hidden; }
   [data-loop-toggle] { display: none; }
   html.pre .hero h1 { visibility: visible; }
 }
+/* the rolling digits sit in 1.2em cells; pull the cells back to the figure's own height */
+.price__fig .num > span > span[aria-hidden="true"] { margin-block: -0.19em; vertical-align: top; }

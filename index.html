@@ -90,11 +90,11 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
   <div class="prices">
    <article class="plate price">
     <h3>Lifters in Sweden</h3>
-    <p class="price__fig"><span class="num">500</span><span class="price__unit">SEK<small>per month</small></span></p>
+    <p class="price__fig"><span class="num" data-countup="500">500</span><span class="price__unit">SEK<small>per month</small></span></p>
    </article>
    <article class="plate price">
     <h3>International lifters</h3>
-    <p class="price__fig"><span class="num">50</span><span class="price__unit">EUR<small>per month</small></span></p>
+    <p class="price__fig"><span class="num" data-countup="50">50</span><span class="price__unit">EUR<small>per month</small></span></p>
    </article>
    <div class="prices__cta">
     <p>Both include everything in the coaching: program, daily feedback and advice.</p>
@@ -318,8 +318,10 @@ else{
    if(id==='#main')t.focus?.();
   });
  }
- // The one reveal: the hero head rises out of a mask
+ // The hero head rises out of a mask
  SplitText.create(document.querySelector('.hero h1'),{type:'words',mask:'words',autoSplit:true,onSplit(self){done();return gsap.from(self.words,{yPercent:110,duration:.8,ease:'expo.out',stagger:.06})}});
+ // How it works: the five steps come up one at a time
+ gsap.from('.steps li',{y:32,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.steps',start:'top 82%',once:true}});
 }
 }
 </script>
