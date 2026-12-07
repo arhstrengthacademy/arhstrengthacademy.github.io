@@ -146,7 +146,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
  <div class="container split">
   <div class="contact">
    <h2>Apply for coaching</h2>
-   <p class="lead">Tell me where you are and where you want to go. The form turns into a ready email to me.</p>
+   <p class="lead">Tell me where you are and where you want to go. The form comes straight to my inbox.</p>
    <dl>
     <div><dt>Coach</dt><dd>Anton Rivas Huerta</dd></div>
     <div><dt>Email</dt><dd><a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></dd></div>
@@ -164,7 +164,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <label class="third">Bench press (kg)<input id="f-bp" type="number" inputmode="decimal" min="0" step="2.5"></label>
     <label class="third">Deadlift (kg)<input id="f-dl" type="number" inputmode="decimal" min="0" step="2.5"></label>
     <label class="full">Goals and other info<textarea id="f-msg" placeholder="E.g. first meet this spring, 100 kg bench, old knee injury"></textarea></label>
-    <button class="btn btn--primary" type="submit">Create application</button>
+    <button class="btn btn--primary" type="submit">Send application</button>
     <div class="status" id="msg" role="status" aria-live="polite"></div>
    </form>
   </div>
@@ -226,7 +226,7 @@ const fq=document.getElementById('faq');
 faq.forEach(([q,a],i)=>{const d=document.createElement('details');if(!i)d.open=true;const s=document.createElement('summary');s.textContent=q;const p=document.createElement('p');p.textContent=a;d.append(s,p);fq.append(d)});
 
 // Application: sent straight to Anton's email through Web3Forms; the email app is the fallback
-const W3F_KEY='';
+const W3F_KEY='0dff453d-dda2-4806-b229-6d56bedc1492';
 const field=(id,ok)=>{const el=document.getElementById(id);el.toggleAttribute('aria-invalid',!ok);return ok};
 const form=document.getElementById('apply'),msg=document.getElementById('msg'),sendBtn=form.querySelector('button[type=submit]');
 const fallback=(name,body,lead)=>{
