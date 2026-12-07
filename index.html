@@ -25,7 +25,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 
 <nav class="nav" aria-label="Main menu">
  <a class="nav__mark" href="#top"><img src="logo-blue.png" alt="ARH Strength Academy" width="64" height="55"></a>
- <ul>
+ <button class="btn btn--secondary nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+ <ul id="navlinks">
   <li><a href="#coaching">Coaching</a></li>
   <li><a href="#prices">Prices</a></li>
   <li><a href="#how-it-works">How it works</a></li>
@@ -67,7 +68,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
  <div class="container split">
   <div>
    <h2>Coaching built around you</h2>
-   <p class="lead" style="margin-top:var(--space-lg)">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
+   <p class="lead spaced">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
   </div>
   <div class="included">
    <h3>What you get</h3>
@@ -141,18 +142,18 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
  <div class="container split">
   <div>
    <h2>Book an intro call</h2>
-   <p class="lead" style="margin-top:var(--space-lg)">Not sure coaching is for you? Pick a time and we talk through your training and goals.</p>
+   <p class="lead spaced">Not sure coaching is for you? Pick a time and we talk through your training and goals.</p>
    <ul class="facts">
     <li><b>Days</b><span>Monday to Friday, 12:00 to 16:00</span></li>
     <li><b>Length</b><span>30 minutes</span></li>
     <li><b>Where</b><span>Video call or phone</span></li>
-    <li><b>Time zone</b><span>Stockholm time (CET)</span></li>
+    <li><b>Time zone</b><span>Stockholm time</span></li>
     <li><b>Confirmation</b><span>Sent to your email when you book</span></li>
    </ul>
   </div>
   <div class="plate book" id="booker">
    <div class="book__bar"><h3>Choose a time</h3><span>Only free times are shown</span></div>
-   <div class="cal-embed" id="cal-embed" aria-label="Booking calendar"></div>
+   <section class="cal-embed" id="cal-embed" aria-label="Booking calendar"></section>
    <p class="book__alt"><span id="cal-note">Booking opens in a new tab if the calendar does not load here.</span><a class="btn btn--secondary" href="https://cal.com/anton-rivas-eqlxpo/30min" target="_blank" rel="noopener">Open the booking calendar</a></p>
   </div>
  </div>
@@ -178,7 +179,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
   </div>
   <div class="plate apply">
    <form class="form" id="apply" novalidate>
-    <label>Name<input id="f-name" autocomplete="name" required></label>
+    <label>Name<input id="f-name" type="text" autocomplete="name" required></label>
     <label>Email<input id="f-mail" type="email" autocomplete="email" required></label>
     <label class="full">Where do you live?
      <select id="f-region"><option>Sweden (500 SEK/month)</option><option>Outside Sweden (50 EUR/month)</option></select>
@@ -279,6 +280,13 @@ form.addEventListener('submit',async e=>{
  }catch{fallback(name,body,'The application could not be sent from here.')}
  finally{sendBtn.disabled=false}
 });
+
+// Phone menu: opens and closes the links under the bar
+const nav=document.querySelector('.nav'),navBtn=nav.querySelector('.nav__toggle');
+const setNav=open=>{nav.classList.toggle('open',open);navBtn.setAttribute('aria-expanded',String(open));navBtn.textContent=open?'Close':'Menu'};
+navBtn.addEventListener('click',()=>setNav(!nav.classList.contains('open')));
+nav.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setNav(false);navBtn.focus()}});
 
 // The marquee: runs only on screen, pauses on hover, focus and the button
 const loop=document.querySelector('[data-loop]');
