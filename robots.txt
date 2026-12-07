@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arhstrengthacademy.github.io/sitemap.xml
