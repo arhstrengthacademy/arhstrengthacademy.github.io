@@ -32,7 +32,7 @@
   --display: "Big Shoulders Display", "Oswald", Impact, sans-serif;
   --sans: "Barlow", "Helvetica Neue", Arial, sans-serif;
 
-  --h1: clamp(3.4rem, 1.6rem + 6.4vw, 7.25rem);
+  --h1: clamp(3.4rem, 1.6rem + 5.2vw, 6.25rem);
   --h2: clamp(2.75rem, 1.6rem + 4.6vw, 5.75rem);
   --wrap: 1280px;
   --gutter: clamp(20px, 4vw, 48px);
@@ -92,7 +92,7 @@ h3 { font: 600 1.25rem/1.25 var(--sans); }
 .hero__photo { position: absolute; inset: 0 0 0 auto; width: 56%; z-index: -1; }
 .hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 42% 30%; }
 .hero__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--bg) 0%, var(--hero-fade) 14%, var(--hero-clear) 36%); }
-.hero h1 { max-width: 9.5ch; }
+.hero h1 { max-width: 10ch; }
 .hero .lead { margin-top: 24px; color: var(--muted); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .hero__price { display: flex; flex-wrap: wrap; gap: 16px 40px; margin-top: 40px; }
