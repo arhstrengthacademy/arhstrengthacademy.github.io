@@ -47,7 +47,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="hero" id="top">
  <div class="wrap hero__grid">
   <div class="hero__text">
-   <p class="eyebrow">ARH Strength Academy</p>
    <h1>Powerlifting coaching in Stockholm</h1>
    <p class="lead">Anton Rivas Huerta writes your program and checks your technique every day.</p>
    <div class="hero__actions">
@@ -87,15 +86,14 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="section" id="coaching">
  <div class="wrap split">
   <div>
-   <p class="eyebrow">What you get</p>
    <h2>Coaching built around you</h2>
    <p class="lead">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
   </div>
   <ul class="gets">
-   <li class="card"><span class="gets__n">01</span><h3>Personal program</h3><p>For squat, bench press and deadlift.</p></li>
-   <li class="card"><span class="gets__n">02</span><h3>Adjusted as you go</h3><p>The program follows how your training goes.</p></li>
-   <li class="card"><span class="gets__n">03</span><h3>Daily feedback</h3><p>On the sets you film and send me.</p></li>
-   <li class="card"><span class="gets__n">04</span><h3>Beyond the gym</h3><p>Advice on warm-up, recovery and nutrition.</p></li>
+   <li><h3>Personal program</h3><p>For squat, bench press and deadlift.</p></li>
+   <li><h3>Adjusted as you go</h3><p>The program follows how your training goes.</p></li>
+   <li><h3>Daily feedback</h3><p>On the sets you film and send me.</p></li>
+   <li><h3>Beyond the gym</h3><p>Advice on warm-up, recovery and nutrition.</p></li>
   </ul>
  </div>
 </section>
@@ -103,7 +101,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="section section--sand" id="prices">
  <div class="wrap">
   <div class="head">
-   <p class="eyebrow">Two prices, one coaching</p>
    <h2>Prices</h2>
    <p class="lead">The same coaching wherever you live. Pay in kronor or euro.</p>
   </div>
@@ -128,7 +125,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="section section--ink" id="how-it-works">
  <div class="wrap">
   <div class="head">
-   <p class="eyebrow">Five steps</p>
    <h2>How it works</h2>
    <p class="lead">From your application to your first session on the program.</p>
   </div>
@@ -148,7 +144,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
    <img src="img/squat.jpg" width="1204" height="1032" loading="lazy" alt="Anton Rivas Huerta in a blue singlet squatting a loaded barbell, with spotters on each side">
   </figure>
   <div class="about__text">
-   <p class="eyebrow">Your coach</p>
    <h2>About me</h2>
    <p class="lead">I’m Anton Rivas Huerta, a powerlifting coach in Stockholm. Two years of powerlifting, five months of coaching.</p>
    <p>No templates. Two lifters with the same maxes can need different training. I build your program around how heavy your sets feel and how your technique holds up.</p>
@@ -165,7 +160,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="section section--sand" id="book">
  <div class="wrap split">
   <div>
-   <p class="eyebrow">Intro call</p>
    <h2>Book an intro call</h2>
    <p class="lead">Not sure coaching is for you? Pick a time and we talk through your training and goals.</p>
    <ul class="facts">
@@ -187,7 +181,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="section" id="questions">
  <div class="wrap split">
   <div>
-   <p class="eyebrow">Questions</p>
    <h2>Frequently asked questions</h2>
   </div>
   <div id="faq"></div>
@@ -197,7 +190,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <section class="section section--sand" id="apply-now">
  <div class="wrap split">
   <div class="contact">
-   <p class="eyebrow">Get started</p>
    <h2>Apply for coaching</h2>
    <p class="lead">Tell me where you are and where you want to go. The form comes straight to my inbox.</p>
    <dl>
@@ -359,8 +351,6 @@ else{
  gsap.from('.steps li',{y:32,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.steps',start:'top 82%',once:true}});
  // The photos settle into place as they come into view
  gsap.utils.toArray('.reveal img').forEach(img=>gsap.from(img,{scale:1.08,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:img,start:'top 90%',once:true}}));
- // The what-you-get cards and the prices follow each other in
- ['.gets','.prices'].forEach(s=>gsap.from(`${s} > *`,{y:24,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:s,start:'top 85%',once:true}}));
 }
 }
 </script>
