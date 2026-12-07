@@ -15,9 +15,10 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"ARH Strength Academy","description":"Powerlifting coaching in Stockholm with Anton Rivas Huerta: a personal program for squat, bench press and deadlift with daily technique feedback.","url":"https://arhstrengthacademy.github.io/","logo":"https://arhstrengthacademy.github.io/logo-blue.png","image":"https://arhstrengthacademy.github.io/logo-blue.png","email":"antonrivashuerta@gmail.com","founder":{"@type":"Person","name":"Anton Rivas Huerta"},"address":{"@type":"PostalAddress","addressLocality":"Stockholm","addressCountry":"SE"},"areaServed":["Sweden","Worldwide"],"makesOffer":[{"@type":"Offer","name":"Powerlifting coaching, lifters in Sweden","price":"500","priceCurrency":"SEK"},{"@type":"Offer","name":"Powerlifting coaching, international lifters","price":"50","priceCurrency":"EUR"}]}
 </script>
 <link rel="icon" href="logo-blue.png">
+<meta name="theme-color" content="#0c0c0d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>
 document.documentElement.classList.add('js');
@@ -28,7 +29,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" aria-label="Main menu">
- <a class="nav__mark" href="#top"><img src="logo-blue.png" alt="ARH Strength Academy" width="64" height="55"></a>
+ <a class="nav__mark" href="#top"><img src="logo-white.png" alt="ARH Strength Academy" width="64" height="55"></a>
  <nav aria-label="Sections">
   <ul id="navlinks">
    <li><a href="#coaching">Coaching</a></li>
@@ -40,12 +41,15 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
   </ul>
  </nav>
  <button class="pill pill--outline nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
- <a class="pill pill--stone nav__apply" href="#apply-now">Apply</a>
+ <a class="pill pill--primary nav__apply" href="#apply-now">Apply</a>
 </header>
 
 <main id="main">
 <section class="hero" id="top">
- <div class="wrap hero__grid">
+ <figure class="hero__photo">
+  <img src="img/deadlift.jpg" width="1320" height="1534" alt="Anton Rivas Huerta locking out a heavy deadlift in a blue singlet and belt" fetchpriority="high">
+ </figure>
+ <div class="wrap hero__inner">
   <div class="hero__text">
    <h1>Powerlifting coaching in Stockholm</h1>
    <p class="lead">Anton Rivas Huerta writes your program and checks your technique every day.</p>
@@ -58,9 +62,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <div><dt>International lifters</dt><dd>50 EUR/month</dd></div>
    </dl>
   </div>
-  <figure class="hero__photo reveal">
-   <img src="img/deadlift.jpg" width="1320" height="1534" alt="Anton Rivas Huerta locking out a heavy deadlift in a blue singlet and belt" fetchpriority="high">
-  </figure>
  </div>
 </section>
 
@@ -255,8 +256,8 @@ document.getElementById('next').innerHTML=next.map(d=>`<li><a class="day" href="
 const embed=document.getElementById('cal-embed');
 function calOff(){embed.hidden=true;document.querySelector('.book__alt .pill').classList.replace('pill--outline','pill--primary');document.getElementById('cal-note').textContent='Pick a day and a free time in the booking calendar. You get a confirmation by email.'}
 Cal('init','intro',{origin:'https://cal.com'});
-Cal.ns.intro('inline',{elementOrSelector:'#cal-embed',calLink:'anton-rivas-eqlxpo/30min',config:{layout:'month_view',theme:'light'}});
-Cal.ns.intro('ui',{theme:'light',hideEventTypeDetails:true,layout:'month_view',cssVarsPerTheme:{light:{'cal-brand':'#0362fa'}}});
+Cal.ns.intro('inline',{elementOrSelector:'#cal-embed',calLink:'anton-rivas-eqlxpo/30min',config:{layout:'month_view',theme:'dark'}});
+Cal.ns.intro('ui',{theme:'dark',hideEventTypeDetails:true,layout:'month_view',cssVarsPerTheme:{dark:{'cal-brand':'#c81f16'}}});
 setTimeout(()=>{if(!embed.querySelector('iframe'))calOff()},6000);
 
 // Questions
@@ -350,6 +351,7 @@ else{
  // How it works: the five steps come up one at a time
  gsap.from('.steps li',{y:32,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.steps',start:'top 82%',once:true}});
  // The photos settle into place as they come into view
+ gsap.from('.hero__photo img',{scale:1.12,duration:1.8,ease:'expo.out'});
  gsap.utils.toArray('.reveal img').forEach(img=>gsap.from(img,{scale:1.08,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:img,start:'top 90%',once:true}}));
 }
 }
