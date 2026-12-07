@@ -17,7 +17,7 @@
 <link rel="icon" href="logo-blue.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>
 document.documentElement.classList.add('js');
@@ -27,92 +27,108 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav" aria-label="Main menu">
+<header class="nav" aria-label="Main menu">
  <a class="nav__mark" href="#top"><img src="logo-blue.png" alt="ARH Strength Academy" width="64" height="55"></a>
- <button class="btn btn--secondary nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
- <ul id="navlinks">
-  <li><a href="#coaching">Coaching</a></li>
-  <li><a href="#prices">Prices</a></li>
-  <li><a href="#how-it-works">How it works</a></li>
-  <li><a href="#about">About me</a></li>
-  <li><a href="#book">Book a call</a></li>
-  <li><a href="#questions">FAQ</a></li>
- </ul>
- <a class="btn btn--primary" href="#apply-now">Apply</a>
-</nav>
+ <nav aria-label="Sections">
+  <ul id="navlinks">
+   <li><a href="#coaching">Coaching</a></li>
+   <li><a href="#prices">Prices</a></li>
+   <li><a href="#how-it-works">How it works</a></li>
+   <li><a href="#about">About me</a></li>
+   <li><a href="#book">Book a call</a></li>
+   <li><a href="#questions">FAQ</a></li>
+  </ul>
+ </nav>
+ <button class="pill pill--outline nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+ <a class="pill pill--stone nav__apply" href="#apply-now">Apply</a>
+</header>
 
 <main id="main">
 <section class="hero" id="top">
- <div class="container hero__grid">
-  <div>
+ <div class="wrap hero__grid">
+  <div class="hero__text">
+   <p class="eyebrow">ARH Strength Academy</p>
    <h1>Powerlifting coaching in Stockholm</h1>
-   <p class="lead">Anton Rivas Huerta writes your program and checks your technique.</p>
+   <p class="lead">Anton Rivas Huerta writes your program and checks your technique every day.</p>
    <div class="hero__actions">
-    <a class="btn btn--primary" href="#apply-now">Apply for coaching</a>
-    <a class="btn btn--secondary" href="#book">Book an intro call</a>
+    <a class="pill pill--primary" href="#apply-now">Apply for coaching</a>
+    <a class="pill pill--outline" href="#book">Book an intro call</a>
    </div>
-   <dl class="hero__price"><div><dt>Lifters in Sweden</dt><dd><b>500</b> SEK/month</dd></div><div><dt>International lifters</dt><dd><b>50</b> EUR/month</dd></div></dl>
+   <dl class="hero__price">
+    <div><dt>Lifters in Sweden</dt><dd>500 SEK/month</dd></div>
+    <div><dt>International lifters</dt><dd>50 EUR/month</dd></div>
+   </dl>
   </div>
-  <div class="plate times">
-   <div class="times__top"><h2>Next intro calls</h2><span>30 minutes, video call or phone</span></div>
-   <ul class="times__list" id="next"></ul>
-   <div class="times__foot"><span>Only free times are shown when you pick a day</span><a href="#book">See the calendar</a></div>
+  <figure class="hero__photo reveal">
+   <img src="img/deadlift.jpg" width="1320" height="1534" alt="Anton Rivas Huerta locking out a heavy deadlift in a blue singlet and belt" fetchpriority="high">
+  </figure>
+ </div>
+</section>
+
+<section class="calls" aria-labelledby="calls-title">
+ <div class="wrap">
+  <div class="calls__card">
+   <div class="calls__head">
+    <h2 id="calls-title">Next intro calls</h2>
+    <p>30 minutes, video call or phone. Monday to Friday, 12:00 to 16:00.</p>
+   </div>
+   <ul class="calls__days" id="next"></ul>
   </div>
  </div>
 </section>
 
-<div class="lifts-strip" data-loop>
+<div class="lifts" data-loop>
  <div id="velocity" aria-hidden="true">
-  <div class="lifts-strip__static"><span>Squat</span><span>Bench press</span><span>Deadlift</span></div>
+  <div class="lifts__static"><span>Squat</span><span>Bench press</span><span>Deadlift</span></div>
  </div>
- <button class="btn btn--secondary" type="button" data-loop-toggle>Pause</button>
+ <button class="pill pill--outline" type="button" data-loop-toggle>Pause</button>
 </div>
 
-<section id="coaching">
- <div class="container split">
+<section class="section" id="coaching">
+ <div class="wrap split">
   <div>
+   <p class="eyebrow">What you get</p>
    <h2>Coaching built around you</h2>
-   <p class="lead spaced">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
+   <p class="lead">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
   </div>
-  <div class="included">
-   <h3>What you get</h3>
-   <ul>
-    <li>Personal program for squat, bench press and deadlift</li>
-    <li>Program adjusted to how your training goes</li>
-    <li>Daily feedback on your filmed sets</li>
-    <li>Advice on warm-up, recovery and nutrition</li>
-   </ul>
-  </div>
+  <ul class="gets">
+   <li class="card"><span class="gets__n">01</span><h3>Personal program</h3><p>For squat, bench press and deadlift.</p></li>
+   <li class="card"><span class="gets__n">02</span><h3>Adjusted as you go</h3><p>The program follows how your training goes.</p></li>
+   <li class="card"><span class="gets__n">03</span><h3>Daily feedback</h3><p>On the sets you film and send me.</p></li>
+   <li class="card"><span class="gets__n">04</span><h3>Beyond the gym</h3><p>Advice on warm-up, recovery and nutrition.</p></li>
+  </ul>
  </div>
 </section>
 
-<section class="band" id="prices">
- <div class="container">
+<section class="section section--sand" id="prices">
+ <div class="wrap">
   <div class="head">
+   <p class="eyebrow">Two prices, one coaching</p>
    <h2>Prices</h2>
    <p class="lead">The same coaching wherever you live. Pay in kronor or euro.</p>
   </div>
   <div class="prices">
-   <article class="plate price">
+   <article class="card price">
     <h3>Lifters in Sweden</h3>
-    <p class="price__fig"><span class="num" data-countup="500">500</span><span class="price__unit">SEK<small>per month</small></span></p>
+    <p class="price__fig"><span class="price__num" data-countup="500">500</span><span class="price__unit">SEK<small>per month</small></span></p>
    </article>
-   <article class="plate price">
+   <article class="card price">
     <h3>International lifters</h3>
-    <p class="price__fig"><span class="num" data-countup="50">50</span><span class="price__unit">EUR<small>per month</small></span></p>
+    <p class="price__fig"><span class="price__num" data-countup="50">50</span><span class="price__unit">EUR<small>per month</small></span></p>
    </article>
    <div class="prices__cta">
     <p>Both include everything in the coaching: program, daily feedback and advice.</p>
-    <a class="btn btn--primary" href="#apply-now">Apply for coaching</a>
-    <a href="#book">Not sure yet? Book an intro call</a>
+    <a class="pill pill--primary" href="#apply-now">Apply for coaching</a>
+    <a class="textlink" href="#book">Not sure yet? Book an intro call</a>
    </div>
   </div>
  </div>
 </section>
 
-<section class="band band--ink" id="how-it-works">
- <div class="container">
+<section class="section section--ink" id="how-it-works">
+ <div class="wrap">
   <div class="head">
+   <p class="eyebrow">Five steps</p>
    <h2>How it works</h2>
    <p class="lead">From your application to your first session on the program.</p>
   </div>
@@ -126,27 +142,32 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
  </div>
 </section>
 
-<section id="about">
- <div class="container split">
-  <div class="about">
+<section class="section" id="about">
+ <div class="wrap about">
+  <figure class="about__photo reveal">
+   <img src="img/squat.jpg" width="1204" height="1032" loading="lazy" alt="Anton Rivas Huerta in a blue singlet squatting a loaded barbell, with spotters on each side">
+  </figure>
+  <div class="about__text">
+   <p class="eyebrow">Your coach</p>
    <h2>About me</h2>
    <p class="lead">I’m Anton Rivas Huerta, a powerlifting coach in Stockholm. Two years of powerlifting, five months of coaching.</p>
    <p>No templates. Two lifters with the same maxes can need different training. I build your program around how heavy your sets feel and how your technique holds up.</p>
+   <ul class="rows">
+    <li><b><i class="lift lift--squat" aria-hidden="true"></i>Squat</b><span>Depth, a braced core and a bar path that holds as the weight goes up.</span></li>
+    <li><b><i class="lift lift--bench" aria-hidden="true"></i>Bench press</b><span>Setup, arch and a paused rep that meets competition rules.</span></li>
+    <li><b><i class="lift lift--deadlift" aria-hidden="true"></i>Deadlift</b><span>Conventional or sumo, whichever suits your body.</span></li>
+    <li><b><i class="lift lift--more" aria-hidden="true"></i>Beyond the lifts</b><span>Warm-up, mobility, sleep and food that support your training.</span></li>
+   </ul>
   </div>
-  <ul class="rows">
-   <li><b><i class="lift lift--squat" aria-hidden="true"></i>Squat</b><span>Depth, a braced core and a bar path that holds as the weight goes up.</span></li>
-   <li><b><i class="lift lift--bench" aria-hidden="true"></i>Bench press</b><span>Setup, arch and a paused rep that meets competition rules.</span></li>
-   <li><b><i class="lift lift--deadlift" aria-hidden="true"></i>Deadlift</b><span>Conventional or sumo, whichever suits your body.</span></li>
-   <li><b><i class="lift lift--more" aria-hidden="true"></i>Beyond the lifts</b><span>Warm-up, mobility, sleep and food that support your training.</span></li>
-  </ul>
  </div>
 </section>
 
-<section class="band" id="book">
- <div class="container split">
+<section class="section section--sand" id="book">
+ <div class="wrap split">
   <div>
+   <p class="eyebrow">Intro call</p>
    <h2>Book an intro call</h2>
-   <p class="lead spaced">Not sure coaching is for you? Pick a time and we talk through your training and goals.</p>
+   <p class="lead">Not sure coaching is for you? Pick a time and we talk through your training and goals.</p>
    <ul class="facts">
     <li><b>Days</b><span>Monday to Friday, 12:00 to 16:00</span></li>
     <li><b>Length</b><span>30 minutes</span></li>
@@ -155,24 +176,28 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <li><b>Confirmation</b><span>Sent to your email when you book</span></li>
    </ul>
   </div>
-  <div class="plate book" id="booker">
+  <div class="card book" id="booker">
    <div class="book__bar"><h3>Choose a time</h3><span>Only free times are shown</span></div>
    <section class="cal-embed" id="cal-embed" aria-label="Booking calendar"></section>
-   <p class="book__alt"><span id="cal-note">Booking opens in a new tab if the calendar does not load here.</span><a class="btn btn--secondary" href="https://cal.com/anton-rivas-eqlxpo/30min" target="_blank" rel="noopener">Open the booking calendar</a></p>
+   <p class="book__alt"><span id="cal-note">Booking opens in a new tab if the calendar does not load here.</span><a class="pill pill--outline" href="https://cal.com/anton-rivas-eqlxpo/30min" target="_blank" rel="noopener">Open the booking calendar</a></p>
   </div>
  </div>
 </section>
 
-<section id="questions">
- <div class="container split">
-  <h2>Frequently asked questions</h2>
+<section class="section" id="questions">
+ <div class="wrap split">
+  <div>
+   <p class="eyebrow">Questions</p>
+   <h2>Frequently asked questions</h2>
+  </div>
   <div id="faq"></div>
  </div>
 </section>
 
-<section class="band" id="apply-now">
- <div class="container split">
+<section class="section section--sand" id="apply-now">
+ <div class="wrap split">
   <div class="contact">
+   <p class="eyebrow">Get started</p>
    <h2>Apply for coaching</h2>
    <p class="lead">Tell me where you are and where you want to go. The form comes straight to my inbox.</p>
    <dl>
@@ -181,7 +206,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <div><dt>Location</dt><dd>Stockholm</dd></div>
    </dl>
   </div>
-  <div class="plate apply">
+  <div class="card apply">
    <form class="form" id="apply" novalidate>
     <label>Name<input id="f-name" type="text" autocomplete="name" required></label>
     <label>Email<input id="f-mail" type="email" autocomplete="email" required></label>
@@ -195,7 +220,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <label class="third">Bench press (kg)<input id="f-bp" type="number" inputmode="decimal" min="0" step="2.5"></label>
     <label class="third">Deadlift (kg)<input id="f-dl" type="number" inputmode="decimal" min="0" step="2.5"></label>
     <label class="full">Goals and other info<textarea id="f-msg" placeholder="E.g. first meet this spring, 100 kg bench, old knee injury"></textarea></label>
-    <button class="btn btn--primary" type="submit">Send application</button>
+    <button class="pill pill--primary" type="submit">Send application</button>
     <div class="status" id="msg" role="status" aria-live="polite"></div>
    </form>
   </div>
@@ -203,13 +228,14 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 </section>
 </main>
 
-<footer class="mast">
- <div class="container">
-  <p class="mast__word">ARH Strength Academy</p>
-  <div class="mast__row">
+<footer class="foot">
+ <div class="wrap">
+  <p class="foot__word">ARH Strength Academy</p>
+  <div class="foot__row">
    <span>Powerlifting coaching in Stockholm with Anton Rivas Huerta</span>
    <ul>
     <li><a href="#coaching">Coaching</a></li>
+    <li><a href="#prices">Prices</a></li>
     <li><a href="#book">Book a call</a></li>
     <li><a href="#apply-now">Apply</a></li>
     <li><a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></li>
@@ -222,23 +248,20 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 <script>
 {
 const MAIL='antonrivashuerta@gmail.com';
-const HOURS=['12:00','12:30','13:00','13:30','14:00','14:30','15:00','15:30'];
 const weekday=d=>d.getDay()!==0&&d.getDay()!==6;
-const long=d=>d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
-const short=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
 const copyBtn=(btn,text)=>btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);btn.textContent='Copied'}catch{btn.textContent='Couldn’t copy'}});
 
-// Hero: the next four weekdays, each opening the booking calendar on that day
+// Next intro calls: the next four weekdays, each opening the booking calendar on that day
 const CAL='https://cal.com/anton-rivas-eqlxpo/30min';
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const next=[];
 for(const d=new Date();next.length<4;){d.setDate(d.getDate()+1);if(weekday(d))next.push(new Date(d))}
-document.getElementById('next').innerHTML=next.map(d=>`<li class="times__row"><div class="times__day">${d.toLocaleDateString('en-GB',{weekday:'short'})} ${d.getDate()}<small>${d.toLocaleDateString('en-GB',{month:'long'})}</small></div><span class="times__hours">12:00 to 16:00</span><a class="slot" href="${CAL}?date=${iso(d)}&month=${iso(d).slice(0,7)}" target="_blank" rel="noopener" aria-label="See free times on ${long(d)}">See free times</a></li>`).join('');
+document.getElementById('next').innerHTML=next.map(d=>`<li><a class="day" href="${CAL}?date=${iso(d)}&month=${iso(d).slice(0,7)}" target="_blank" rel="noopener"><span class="day__wd">${d.toLocaleDateString('en-GB',{weekday:'short'})}</span><span class="day__n">${d.getDate()}</span><span class="day__m">${d.toLocaleDateString('en-GB',{month:'long'})}</span><span class="day__cta">See free times</span></a></li>`).join('');
 
 // Booking: the Cal.com calendar, inline when it loads, a link when it does not
 (function(C,A,L){let p=function(a,ar){a.q.push(ar)};let d=C.document;C.Cal=C.Cal||function(){let cal=C.Cal;let ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];const sc=d.head.appendChild(d.createElement('script'));sc.src=A;sc.onerror=()=>calOff();cal.loaded=true}if(ar[0]===L){const api=function(){p(api,arguments)};const namespace=ar[1];api.q=api.q||[];if(typeof namespace==='string'){cal.ns[namespace]=cal.ns[namespace]||api;p(cal.ns[namespace],ar);p(cal,['initNamespace',namespace])}else p(cal,ar);return}p(cal,ar)}})(window,'https://app.cal.com/embed/embed.js','init');
 const embed=document.getElementById('cal-embed');
-function calOff(){embed.hidden=true;document.querySelector('.book__alt .btn').classList.replace('btn--secondary','btn--primary');document.getElementById('cal-note').textContent='Pick a day and a free time in the booking calendar. You get a confirmation by email.'}
+function calOff(){embed.hidden=true;document.querySelector('.book__alt .pill').classList.replace('pill--outline','pill--primary');document.getElementById('cal-note').textContent='Pick a day and a free time in the booking calendar. You get a confirmation by email.'}
 Cal('init','intro',{origin:'https://cal.com'});
 Cal.ns.intro('inline',{elementOrSelector:'#cal-embed',calLink:'anton-rivas-eqlxpo/30min',config:{layout:'month_view',theme:'light'}});
 Cal.ns.intro('ui',{theme:'light',hideEventTypeDetails:true,layout:'month_view',cssVarsPerTheme:{light:{'cal-brand':'#0362fa'}}});
@@ -262,7 +285,7 @@ const W3F_KEY='0dff453d-dda2-4806-b229-6d56bedc1492';
 const field=(id,ok)=>{const el=document.getElementById(id);el.toggleAttribute('aria-invalid',!ok);return ok};
 const form=document.getElementById('apply'),msg=document.getElementById('msg'),sendBtn=form.querySelector('button[type=submit]');
 const fallback=(name,body,lead)=>{
- msg.innerHTML='<p></p><div class="actions"><a class="btn btn--primary" id="mailgo">Open email</a><button class="btn btn--secondary" type="button" id="copy">Copy text</button></div>';
+ msg.innerHTML='<p></p><div class="actions"><a class="pill pill--primary" id="mailgo">Open email</a><button class="pill pill--outline" type="button" id="copy">Copy text</button></div>';
  msg.querySelector('p').textContent=`${lead} Send your application with the button below; it opens your email app with everything filled in. If it doesn’t, copy the text and email it to ${MAIL}.`;
  document.getElementById('mailgo').href=`mailto:${MAIL}?subject=${encodeURIComponent('Coaching application: '+name)}&body=${encodeURIComponent(body)}`;
  copyBtn(document.getElementById('copy'),body);
@@ -334,6 +357,10 @@ else{
  SplitText.create(document.querySelector('.hero h1'),{type:'words',mask:'words',autoSplit:true,onSplit(self){done();return gsap.from(self.words,{yPercent:110,duration:.8,ease:'expo.out',stagger:.06})}});
  // How it works: the five steps come up one at a time
  gsap.from('.steps li',{y:32,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.steps',start:'top 82%',once:true}});
+ // The photos settle into place as they come into view
+ gsap.utils.toArray('.reveal img').forEach(img=>gsap.from(img,{scale:1.08,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:img,start:'top 90%',once:true}}));
+ // The what-you-get cards and the prices follow each other in
+ ['.gets','.prices'].forEach(s=>gsap.from(`${s} > *`,{y:24,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:s,start:'top 85%',once:true}}));
 }
 }
 </script>
