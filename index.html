@@ -195,8 +195,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
   </div>
   <div class="card apply">
    <form class="form" id="apply" novalidate>
-    <label>Name<input id="f-name" type="text" autocomplete="name" required></label>
-    <label>Email<input id="f-mail" type="email" autocomplete="email" required></label>
+    <label>Name<input id="f-name" type="text" autocomplete="name" maxlength="100" required></label>
+    <label>Email<input id="f-mail" type="email" autocomplete="email" maxlength="254" required></label>
     <label class="full">Where do you live?
      <select id="f-region"><option>Sweden (500 SEK/month)</option><option>Outside Sweden (50 EUR/month)</option></select>
     </label>
@@ -206,7 +206,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
     <label class="third">Squat (kg)<input id="f-sq" type="number" inputmode="decimal" min="0" step="2.5"></label>
     <label class="third">Bench press (kg)<input id="f-bp" type="number" inputmode="decimal" min="0" step="2.5"></label>
     <label class="third">Deadlift (kg)<input id="f-dl" type="number" inputmode="decimal" min="0" step="2.5"></label>
-    <label class="full">Goals and other info<textarea id="f-msg" placeholder="E.g. first meet this spring, 100 kg bench, old knee injury"></textarea></label>
+    <label class="full">Goals and other info<textarea id="f-msg" maxlength="3000" placeholder="E.g. first meet this spring, 100 kg bench, old knee injury"></textarea></label>
+    <input id="f-bot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
     <button class="pill pill--primary" type="submit">Send application</button>
     <div class="status" id="msg" role="status" aria-live="polite"></div>
    </form>
@@ -285,7 +286,7 @@ form.addEventListener('submit',async e=>{
  if(!W3F_KEY){fallback(name,body,'Nothing is sent yet.');return}
  sendBtn.disabled=true;msg.textContent='Sending your application…';
  try{
-  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3F_KEY,subject:'Coaching application: '+name,from_name:'ARH Strength Academy website',replyto:mail,name,email:mail,'Lives in':v('f-region'),'Training experience':v('f-exp'),'Squat (kg)':v('f-sq')||'-','Bench press (kg)':v('f-bp')||'-','Deadlift (kg)':v('f-dl')||'-','Goals and other info':v('f-msg')||'-',botcheck:''})});
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3F_KEY,subject:'Coaching application: '+name,from_name:'ARH Strength Academy website',replyto:mail,name,email:mail,'Lives in':v('f-region'),'Training experience':v('f-exp'),'Squat (kg)':v('f-sq')||'-','Bench press (kg)':v('f-bp')||'-','Deadlift (kg)':v('f-dl')||'-','Goals and other info':v('f-msg')||'-',botcheck:document.getElementById('f-bot').checked?'on':''})});
   const j=await r.json();
   if(!j.success)throw new Error(j.message);
   form.reset();msg.textContent=`Thanks ${name}, your application is sent. I’ll get back to you at ${mail}.`;
