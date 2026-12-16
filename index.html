@@ -15,11 +15,11 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"ARH Strength Academy","description":"Powerlifting coaching with Anton Rivas Huerta: a personal program for squat, bench press and deadlift with daily technique feedback.","url":"https://arhstrengthacademy.github.io/","logo":"https://arhstrengthacademy.github.io/logo-blue.png","image":"https://arhstrengthacademy.github.io/logo-blue.png","email":"antonrivashuerta@gmail.com","founder":{"@type":"Person","name":"Anton Rivas Huerta"},"address":{"@type":"PostalAddress","addressLocality":"Stockholm","addressCountry":"SE"},"areaServed":["Sweden","Worldwide"],"makesOffer":[{"@type":"Offer","name":"Powerlifting coaching, lifters in Sweden","price":"500","priceCurrency":"SEK"},{"@type":"Offer","name":"Powerlifting coaching, international lifters","price":"50","priceCurrency":"EUR"}]}
 </script>
 <link rel="icon" href="logo-blue.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0a0e1a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2026-12-07-blue4">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2026-12-16-meetday">
 <script>
 document.documentElement.classList.add('js');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('pre');setTimeout(()=>document.documentElement.classList.remove('pre'),2500)}
@@ -27,9 +27,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="nav" aria-label="Main menu">
- <a class="nav__mark" href="#top"><img src="logo-blue.png" alt="ARH Strength Academy" width="64" height="55"></a>
+ <a class="nav__mark" href="#top"><img src="logo-white.png" alt="" width="56" height="48"><span>ARH Strength<small>Academy</small></span></a>
  <nav aria-label="Sections">
   <ul id="navlinks">
    <li><a href="#coaching">Coaching</a></li>
@@ -41,171 +40,192 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
    <li><a href="#questions">FAQ</a></li>
   </ul>
  </nav>
- <button class="pill pill--outline nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
- <a class="pill pill--primary nav__apply" href="#apply-now">Apply</a>
+ <button class="pill pill--ghost nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+ <a class="pill pill--primary nav__apply" href="#apply-now">Apply<span class="nav__apply-more"> for coaching</span></a>
 </header>
-
 <main id="main">
 <section class="hero" id="top">
- <figure class="hero__photo">
-  <img src="img/deadlift-1200.jpg" srcset="img/deadlift-1200.jpg 1200w, img/deadlift-2400.jpg 2400w" sizes="(max-width: 1023px) 100vw, 56vw" width="1200" height="1395" alt="Anton Rivas Huerta locking out a heavy deadlift in a blue singlet and belt" fetchpriority="high">
- </figure>
  <div class="wrap hero__inner">
   <div class="hero__text">
-   <h1>Daily feedback on your lifts</h1>
-   <p class="lead">I write your program and look at your lifts every day.</p>
+   <p class="eyebrow eyebrow--lights"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>Powerlifting coaching · Online</p>
+   <h1>Daily <span class="hl">feedback</span> on your lifts.</h1>
+   <p class="lead">I write your program and look at your lifts every day. You film your heavy sets, I tell you what to change.</p>
    <div class="hero__actions">
     <a class="pill pill--primary" href="#apply-now">Apply for coaching</a>
-    <a class="pill pill--outline" href="#book">Book an intro call</a>
+    <a class="pill pill--ghost" href="#book">Book an intro call</a>
    </div>
    <dl class="hero__price">
-    <div><dt>Lifters in Sweden</dt><dd>500 SEK/month</dd></div>
-    <div><dt>International lifters</dt><dd>50 EUR/month</dd></div>
+    <div><dt>Lifters in Sweden</dt><dd>500 SEK<small>/month</small></dd></div>
+    <div><dt>International lifters</dt><dd>50 EUR<small>/month</small></dd></div>
    </dl>
   </div>
+  <figure class="hero__photo">
+   <img src="img/squat-1200.jpg" srcset="img/squat-1200.jpg 1200w, img/squat-2400.jpg 2400w" sizes="(max-width: 1023px) 100vw, 40vw" width="1200" height="1029" alt="Anton Rivas Huerta in a blue singlet squatting a loaded barbell, with spotters on each side" fetchpriority="high">
+   <figcaption><span class="lights lights--big" aria-hidden="true"><i></i><i></i><i></i></span><span><strong>Send me your heavy sets.</strong> I watch them and get back to you every day.</span></figcaption>
+  </figure>
  </div>
 </section>
-
-<section class="section section--first" id="coaching">
 <div class="lifts" data-loop>
  <div id="velocity" aria-hidden="true">
   <div class="lifts__static"><span>Squat</span><span>Bench press</span><span>Deadlift</span></div>
  </div>
- <button class="pill pill--outline" type="button" data-loop-toggle>Pause</button>
+ <button class="pill pill--ghost" type="button" data-loop-toggle>Pause</button>
 </div>
+<section class="section" id="coaching">
  <div class="wrap split">
-  <div>
+  <div class="intro">
+   <p class="eyebrow">01 — Coaching</p>
    <h2>What you get</h2>
    <p class="lead">Your program starts from your maxes, your training history and the days you can train. Same setup whether you’re new or chasing a meet PR.</p>
   </div>
   <ul class="gets">
-   <li><h3>Personal program</h3><p>For squat, bench press and deadlift.</p></li>
-   <li><h3>Adjusted as you go</h3><p>If a week goes worse or better than planned, I change the program.</p></li>
-   <li><h3>Daily feedback</h3><p>On the sets you film and send me.</p></li>
-   <li><h3>Beyond the gym</h3><p>Advice on warm-up, recovery and nutrition.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l4 4v14H4V3z"/><path d="M8 11h8M8 15h8M8 7h4"/></svg><h3>Personal program</h3><p>For squat, bench press and deadlift.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><h3>Adjusted as you go</h3><p>If a week goes worse or better than planned, I change the program.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg><h3>Daily feedback</h3><p>On the sets you film and send me.</p></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg><h3>Beyond the gym</h3><p>Advice on warm-up, recovery and nutrition.</p></li>
   </ul>
  </div>
 </section>
-
-<section class="section section--sand" id="prices">
+<section class="section section--ink" id="prices">
  <div class="wrap">
   <div class="head">
-   <h2>Prices</h2>
+   <div>
+    <p class="eyebrow">02 — Prices</p>
+    <h2>What it costs</h2>
+   </div>
    <p class="lead">The same coaching wherever you live. Pay in kronor or euro.</p>
   </div>
   <div class="prices">
-   <article class="card price">
-    <h3>Lifters in Sweden</h3>
-    <p class="price__fig"><span class="price__num" data-countup="500">500</span><span class="price__unit">SEK<small>per month</small></span></p>
-   </article>
-   <article class="card price">
-    <h3>International lifters</h3>
-    <p class="price__fig"><span class="price__num" data-countup="50">50</span><span class="price__unit">EUR<small>per month</small></span></p>
-   </article>
-   <div class="prices__cta">
-    <p>Both include the full coaching.</p>
+   <article class="price">
+    <div class="price__top"><h3>Lifters in Sweden</h3><span class="tag">SEK</span></div>
+    <p class="price__fig"><span class="price__num" data-countup="500">500</span><span class="price__unit">SEK / month</span></p>
+    <ul class="checks">
+     <li>Personal program for all three lifts</li>
+     <li>Daily feedback on your videos</li>
+     <li>Program adjusted week to week</li>
+     <li>Warm-up, recovery and nutrition advice</li>
+    </ul>
     <a class="pill pill--primary" href="#apply-now">Apply for coaching</a>
-    <a class="textlink" href="#book">Not sure yet? Book an intro call</a>
-   </div>
+   </article>
+   <article class="price">
+    <div class="price__top"><h3>International lifters</h3><span class="tag">EUR</span></div>
+    <p class="price__fig"><span class="price__num" data-countup="50">50</span><span class="price__unit">EUR / month</span></p>
+    <ul class="checks">
+     <li>Personal program for all three lifts</li>
+     <li>Daily feedback on your videos</li>
+     <li>Program adjusted week to week</li>
+     <li>Warm-up, recovery and nutrition advice</li>
+    </ul>
+    <a class="pill pill--ghost" href="#apply-now">Apply for coaching</a>
+   </article>
   </div>
+  <p class="prices__note">You get the same coaching either way. Not sure yet? <a class="textlink" href="#book">Book an intro call</a></p>
  </div>
 </section>
-
-<section class="section section--ink" id="how-it-works">
+<section class="section" id="how-it-works">
  <div class="wrap">
   <div class="head">
-   <h2>How it works</h2>
-   <p class="lead">From your application to your first session on the program.</p>
+   <div>
+    <p class="eyebrow">03 — How it works</p>
+    <h2>Day one to meet day</h2>
+   </div>
+   <p class="lead">What happens after you apply.</p>
   </div>
   <ol class="steps">
-   <li><span class="steps__n" aria-hidden="true">01</span><em>Day 1</em><h3>Apply</h3><p>Send your maxes, goals and training days.</p></li>
-   <li><span class="steps__n" aria-hidden="true">02</span><em>Next</em><h3>Kick-off call</h3><p>Injuries, equipment, schedule and goals.</p></li>
-   <li><span class="steps__n" aria-hidden="true">03</span><em>Week 1</em><h3>Your program</h3><p>You start training and film your heavy sets.</p></li>
-   <li><span class="steps__n" aria-hidden="true">04</span><em>Every day</em><h3>Daily feedback</h3><p>I review your videos every day and adjust the plan.</p></li>
-   <li><span class="steps__n" aria-hidden="true">05</span><em>Meet day</em><h3>New maxes</h3><p>Test day or meet, with a plan for every attempt.</p></li>
+   <li><em>01 · Day 1</em><h3>Apply</h3><p>Send your maxes, goals and training days.</p></li>
+   <li><em>02 · Next</em><h3>Kick-off call</h3><p>Injuries, equipment, schedule and goals.</p></li>
+   <li><em>03 · Week 1</em><h3>Your program</h3><p>You start training and film your heavy sets.</p></li>
+   <li class="steps__key"><em>04 · Every day</em><h3>Daily feedback</h3><p>I review your videos every day and adjust the plan.</p></li>
+   <li><em>05 · Meet day</em><h3>New maxes</h3><p>Test day or meet, with a plan for every attempt.</p></li>
   </ol>
  </div>
 </section>
-
-<section class="section section--sand" id="results">
+<section class="section section--blue" id="results">
  <div class="wrap">
   <div class="head">
-   <h2>First results</h2>
+   <div>
+    <p class="eyebrow">04 — Results</p>
+    <h2>First results</h2>
+   </div>
    <p class="lead">My first female athlete added weight to all three lifts in 16 weeks (four training blocks).</p>
   </div>
   <ul class="gains">
-   <li><b><i class="lift lift--squat" aria-hidden="true"></i>Squat</b><p class="gains__num">+5<small>kg</small></p></li>
-   <li><b><i class="lift lift--bench" aria-hidden="true"></i>Bench press</b><p class="gains__num">+20<small>kg</small></p></li>
-   <li><b><i class="lift lift--deadlift" aria-hidden="true"></i>Deadlift</b><p class="gains__num">+15<small>kg</small></p></li>
+   <li><p class="gains__num">+5<small>kg</small></p><b>Squat</b></li>
+   <li><p class="gains__num">+20<small>kg</small></p><b>Bench press</b></li>
+   <li><p class="gains__num">+15<small>kg</small></p><b>Deadlift</b></li>
   </ul>
  </div>
 </section>
-
 <section class="section" id="about">
  <div class="wrap about">
   <figure class="about__photo reveal">
-   <img src="img/squat-1200.jpg" srcset="img/squat-1200.jpg 1200w, img/squat-2400.jpg 2400w" sizes="(max-width: 1023px) 100vw, 55vw" width="1200" height="1029" loading="lazy" alt="Anton Rivas Huerta in a blue singlet squatting a loaded barbell, with spotters on each side">
+   <img src="img/deadlift-1200.jpg" srcset="img/deadlift-1200.jpg 1200w, img/deadlift-2400.jpg 2400w" sizes="(max-width: 1023px) 100vw, 45vw" width="1200" height="1395" loading="lazy" alt="Anton Rivas Huerta locking out a heavy deadlift in a blue singlet and belt">
   </figure>
   <div class="about__text">
+   <p class="eyebrow">05 — Your coach</p>
    <h2>About me</h2>
-   <p class="lead">I’m Anton Rivas Huerta, a powerlifting coach. Two years of powerlifting, five months of coaching.</p>
-   <p>I don’t use templates. Your program is built around how heavy your sets feel and how your technique holds up.</p>
-   <ul class="rows">
-    <li><b><i class="lift lift--squat" aria-hidden="true"></i>Squat</b></li>
-    <li><b><i class="lift lift--bench" aria-hidden="true"></i>Bench press</b></li>
-    <li><b><i class="lift lift--deadlift" aria-hidden="true"></i>Deadlift</b></li>
-    <li><b><i class="lift lift--more" aria-hidden="true"></i>Beyond the lifts</b><span>Warm-up, mobility, sleep and food.</span></li>
+   <p class="lead">I’m Anton Rivas Huerta. I’ve done powerlifting for two years and coached for five months.</p>
+   <p>I don’t use templates. I build your program from how heavy your sets feel and how your technique holds up.</p>
+   <ul class="chips">
+    <li>Squat</li>
+    <li>Bench press</li>
+    <li>Deadlift</li>
+    <li class="chips__dark">Also: warm-up, mobility, sleep and food</li>
    </ul>
   </div>
  </div>
 </section>
-
-<section class="section section--sand" id="book">
- <div class="wrap split">
-  <div>
-   <h2>Book an intro call</h2>
-   <p class="lead">Not sure yet? Book a call and we’ll talk about your training and what you want out of it.</p>
-   <p class="book__when">30 minutes, video call or phone. Monday to Friday, 12:00 to 16:00 Stockholm time.</p>
-   <h3 class="book__next">Next free days</h3>
-   <ul class="calls__days" id="next"></ul>
-  </div>
-  <div class="card book" id="booker">
-   <div class="book__bar"><h3>Choose a time</h3></div>
-   <section class="cal-embed" id="cal-embed" aria-label="Booking calendar"></section>
-   <p class="book__alt"><span id="cal-note">Booking opens in a new tab if the calendar does not load here.</span><a class="pill pill--outline" href="https://cal.com/anton-rivas-eqlxpo/30min" target="_blank" rel="noopener">Open the booking calendar</a></p>
+<section class="section section--tight" id="book">
+ <div class="wrap">
+  <div class="booking">
+   <div class="booking__text">
+    <h2>Book an intro call</h2>
+    <p class="lead">Not sure yet? Book a call and we’ll talk about your training and what you want out of it.</p>
+    <p class="book__when"><span>30 minutes</span><span>Video call or phone</span><span>Mon–Fri 12:00–16:00 (Stockholm)</span></p>
+    <h3 class="book__next">Next free days</h3>
+    <ul class="calls__days" id="next"></ul>
+   </div>
+   <div class="book" id="booker">
+    <div class="book__bar"><h3>Choose a time</h3></div>
+    <section class="cal-embed" id="cal-embed" aria-label="Booking calendar"></section>
+    <p class="book__alt"><span id="cal-note">Booking opens in a new tab if the calendar does not load here.</span><a class="pill pill--outline" href="https://cal.com/anton-rivas-eqlxpo/30min" target="_blank" rel="noopener">Open the booking calendar</a></p>
+   </div>
   </div>
  </div>
 </section>
-
-<section class="section" id="questions">
+<section class="section section--tight" id="questions">
  <div class="wrap split">
-  <div>
-   <h2>Frequently asked questions</h2>
+  <div class="intro">
+   <p class="eyebrow">06 — FAQ</p>
+   <h2>Questions</h2>
   </div>
   <div id="faq"></div>
  </div>
 </section>
-
-<section class="section section--sand" id="apply-now">
+<section class="section section--ink" id="apply-now">
  <div class="wrap split">
   <div class="contact">
-   <h2>Apply for coaching</h2>
+   <p class="eyebrow">07 — Apply</p>
+   <h2>Apply for <span class="hl">coaching</span></h2>
    <p class="lead">Tell me about your training and your goals, and I’ll get back to you.</p>
    <p class="contact__mail">Or email <a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></p>
   </div>
-  <div class="card apply">
+  <div class="apply">
    <form class="form" id="apply" novalidate>
     <label>Name<input id="f-name" type="text" autocomplete="name" maxlength="100" required></label>
     <label>Email<input id="f-mail" type="email" autocomplete="email" maxlength="254" required></label>
-    <label class="full">Where do you live?
+    <label>Where do you live?
      <select id="f-region"><option>Sweden (500 SEK/month)</option><option>Outside Sweden (50 EUR/month)</option></select>
     </label>
-    <label class="full">Training experience
+    <label>Training experience
      <select id="f-exp"><option>Less than 1 year</option><option selected>1 to 3 years</option><option>3 to 5 years</option><option>More than 5 years</option></select>
     </label>
-    <label class="third">Squat (kg)<input id="f-sq" type="number" inputmode="decimal" min="0" step="2.5"></label>
-    <label class="third">Bench press (kg)<input id="f-bp" type="number" inputmode="decimal" min="0" step="2.5"></label>
-    <label class="third">Deadlift (kg)<input id="f-dl" type="number" inputmode="decimal" min="0" step="2.5"></label>
+    <fieldset class="maxes">
+     <legend>Your maxes (kg)</legend>
+     <label>Squat<input id="f-sq" type="number" inputmode="decimal" min="0" step="2.5"></label>
+     <label>Bench press<input id="f-bp" type="number" inputmode="decimal" min="0" step="2.5"></label>
+     <label>Deadlift<input id="f-dl" type="number" inputmode="decimal" min="0" step="2.5"></label>
+    </fieldset>
     <label class="full">Goals and other info<textarea id="f-msg" maxlength="3000" placeholder="E.g. first meet this spring, 100 kg bench, old knee injury"></textarea></label>
     <input id="f-bot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
     <button class="pill pill--primary" type="submit">Send application</button>
@@ -217,18 +237,16 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentEle
 </main>
 
 <footer class="foot">
- <div class="wrap">
-  <p class="foot__word">ARH Strength Academy</p>
-  <div class="foot__row">
-   <ul>
-    <li><a href="#coaching">Coaching</a></li>
-    <li><a href="#prices">Prices</a></li>
-    <li><a href="#book">Book a call</a></li>
-    <li><a href="#apply-now">Apply</a></li>
-    <li><a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></li>
-   </ul>
-   <span>© 2026 ARH Strength Academy</span>
-  </div>
+ <div class="wrap foot__row">
+  <a class="foot__mark" href="#top"><img src="logo-white.png" alt="" width="40" height="34"><span>ARH Strength Academy</span></a>
+  <ul>
+   <li><a href="#coaching">Coaching</a></li>
+   <li><a href="#prices">Prices</a></li>
+   <li><a href="#book">Book a call</a></li>
+   <li><a href="#apply-now">Apply</a></li>
+   <li><a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></li>
+  </ul>
+  <span>© 2026 ARH Strength Academy</span>
  </div>
 </footer>
 
